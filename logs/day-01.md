@@ -89,9 +89,34 @@ Found MIESC while digging through Solidity repos today, bundling 50 security che
 ## 4. Main Post #2 — Evening Build-in-Public (Attach 5s Wallet Connect Clip)
 
 ```tweet:main
-Just shipped native EIP 6963 wallet connect with live Base balances on notchprotocol.org.
+Just shipped native EIP 6963 wallet connect with live Base balances for NOTCH.
 
-Spent way too long making sure the navbar never overflows from 320px iPhone SE to 1133px iPad, and turned the mobile modal into a bottom sheet.
+Spent way too long making sure the navbar never overflows from 320px iPhone SE to 1133px iPad, and turned the mobile modal into a clean bottom sheet.
 
 Small details that make a dApp feel real.
+```
+
+---
+
+## 5. Main Post #3 — Base & Onchain Builders Under 20 Stars (`exp-005` A/B Test)
+
+All 3 are pure Base / Farcaster / Solidity builders (`7–16 ★`, `< 1,000 ★` max repo, native on-chain wallets):
+- `@pedi_eth` — `pedieth/folio` (`7 ★`, Base & Farcaster builder)
+- `@BLAZEPHOENYX` — `blazephoenixxyz-crypto/Blaze-Phoenix-Dex` (`8 ★`, Solidity DEX aggregator across Base & EVM)
+- `@satohub` — `satohubai/onchain-agents` (`16 ★`, daily-updated onchain AI agent & payment rails index)
+
+```tweet:main
+3 Base and onchain builders shipping real open source code under 20 stars:
+
+1. @pedi_eth Folio (7 stars), clean reading layer for long form writing on Farcaster
+2. @BLAZEPHOENYX Blaze Phoenix Dex (8 stars), onchain Solidity DEX router across Base and EVM
+3. @satohub onchain agents (16 stars), daily index of onchain agents and wallets
+
+Shipping under 100 stars on Base? Drop your repo below.
+```
+
+### Base Spotlight — First Self-Reply
+
+```tweet:reply
+All three repos already qualify for a free onchain $NTCH recognition claim (1 star = 1 $NTCH on Base) and a live README SVG badge if you ever want to test it: https://notchprotocol.org
 ```

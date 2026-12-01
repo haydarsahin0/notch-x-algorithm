@@ -74,5 +74,24 @@
     "outcome": "win",
     "lesson": "28 minutes after posting: 35 views, 3 likes, 1 organic RT (11.4% ER) PLUS @0xgoel (Devansh Goel, 41★ DiskPilot Rust/Tauri dev) immediately followed back. Confirmed @haydarvibe has X Premium blue check (boosted reply visibility + >280 char support).",
     "rule_change": "SCALE spotlight_under_100 twice weekly. Leverage X Premium reply-ranking boost on 50-5,000 follower builder threads. Add a crisp visual repo card to Day 2 spotlight. Raise voice_lint default max_chars from 280 to 420 while keeping drafts tight."
+  },
+  {
+    "id": "exp-005",
+    "date": "2026-12-01",
+    "channel": "x_public",
+    "category": "spotlight_base_crypto",
+    "summary": "A/B test: pure Base/Farcaster/Solidity builders under 20 stars (@pedi_eth, @BLAZEPHOENYX, @satohub) who already hold Base wallets.",
+    "metrics": {
+      "impressions": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "follows": 0,
+      "profile_clicks": 0,
+      "claims": 0
+    },
+    "outcome": "pending",
+    "lesson": "Testing whether targeting pure onchain/Base builders converts to more Base claims and Uniswap interest than general dev spotlights.",
+    "rule_change": "Compare exp-005 vs exp-004 after 24h to decide exact ratio of Base-only vs general open-source spotlights."
   }
 ]
