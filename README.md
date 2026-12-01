@@ -6,6 +6,7 @@
 
 **English** · [Türkçe](README.tr.md)
 
+[![Growth Engine CI](https://github.com/haydarsahin0/notch-x-algorithm/actions/workflows/ci.yml/badge.svg)](https://github.com/haydarsahin0/notch-x-algorithm/actions/workflows/ci.yml)
 [![Voice Lint: Zero AI Slop](https://img.shields.io/badge/Voice%20Lint-Zero%20AI%20Slop-265941?style=flat-square)](scripts/voice_lint.py)
 [![NOTCH Protocol](https://api.notchprotocol.org/badge/haydarsahin0/notch.svg?theme=dark&v=2)](https://notchprotocol.org/#passport)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-0052FF?style=flat-square)](scripts/)
