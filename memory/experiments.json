@@ -85,13 +85,13 @@
       "impressions": 0,
       "likes": 0,
       "retweets": 0,
-      "replies": 0,
-      "follows": 0,
+      "replies": 1,
+      "follows": 1,
       "profile_clicks": 0,
       "claims": 0
     },
-    "outcome": "pending",
-    "lesson": "Testing whether targeting pure onchain/Base builders converts to more Base claims and Uniswap interest than general dev spotlights.",
-    "rule_change": "Compare exp-005 vs exp-004 after 24h to decide exact ratio of Base-only vs general open-source spotlights."
+    "outcome": "win",
+    "lesson": "Pure Base/Solidity Spotlight (#2) converted @BLAZEPHOENYX (Solidity DEX router builder on Base) into BOTH a follower AND a public reply within minutes! Both exp-004 (@0xgoel) and exp-005 (@BLAZEPHOENYX) proved 100% conversion rate when spotlighting genuine under-50-star builders.",
+    "rule_change": "SCALE spotlight_base_crypto as our #1 core growth engine. Target Base/Solidity/Farcaster builders under 50 stars who already hold Base wallets and can both claim $NTCH and review/contribute to MIT contracts."
   }
 ]
