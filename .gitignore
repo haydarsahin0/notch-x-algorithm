@@ -1,0 +1,8 @@
+# Runtime outputs & private scratch files
+out/
+logs/*.local.md
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
