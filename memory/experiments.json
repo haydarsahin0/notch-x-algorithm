@@ -82,8 +82,8 @@
     "category": "spotlight_base_crypto",
     "summary": "A/B test: pure Base/Farcaster/Solidity builders under 20 stars (@pedi_eth, @BLAZEPHOENYX, @satohub) who already hold Base wallets.",
     "metrics": {
-      "impressions": 0,
-      "likes": 0,
+      "impressions": 24,
+      "likes": 5,
       "retweets": 0,
       "replies": 1,
       "follows": 1,
@@ -91,7 +91,7 @@
       "claims": 0
     },
     "outcome": "win",
-    "lesson": "Pure Base/Solidity Spotlight (#2) converted @BLAZEPHOENYX (Solidity DEX router builder on Base) into BOTH a follower AND a public reply within minutes! Both exp-004 (@0xgoel) and exp-005 (@BLAZEPHOENYX) proved 100% conversion rate when spotlighting genuine under-50-star builders.",
-    "rule_change": "SCALE spotlight_base_crypto as our #1 core growth engine. Target Base/Solidity/Farcaster builders under 50 stars who already hold Base wallets and can both claim $NTCH and review/contribute to MIT contracts."
+    "lesson": "18 minutes in: 24 views, 5 likes, 1 heartfelt reply + follow-back from @BLAZEPHOENYX (25.0% ER — MORE THAN DOUBLE general tech spotlight's 11.4% ER!). Pure Base/Solidity builders under 20 stars feel genuinely seen and respond emotionally.",
+    "rule_change": "MAKE spotlight_base_crypto (Base/Solidity/Farcaster builders under 50 stars) our flagship repeatable growth engine on X. Always reply back to every emotional builder comment with a genuine technical follow-up question."
   }
 ]
