@@ -58,8 +58,10 @@ flowchart LR
 | [`scripts/scout_x_builders.py`](scripts/scout_x_builders.py) | 0-cost GitHub → X scout finding active `5–100 ★` solo builders (`< 1,000 ★` max repo) with public X handles |
 | [`scripts/x_hot_radar.py`](scripts/x_hot_radar.py) | 0-cost live X Advanced Search URL builder (`within_time:1h` / `3h`) for hot Base & indie dev conversations |
 | [`scripts/voice_lint.py`](scripts/voice_lint.py) | CLI linter that flags AI buzzwords, em-dashes, emoji spam, >280 char drafts, and main-post links |
+| [`scripts/analyze_growth.py`](scripts/analyze_growth.py) | Closed-loop analyzer that scores past moves and outputs `[SCALE]` / `[ITERATE]` / `[KILL]` strategy updates |
+| [`memory/`](memory/) | Empirical memory ([`experiments.json`](memory/experiments.json) + [`LEARNINGS.md`](memory/LEARNINGS.md)) tracking every move & rule update |
 | [`logs/`](logs/) | Chronological daily execution logs starting with [`logs/day-01.md`](logs/day-01.md) |
-| [`tests/test_voice_lint.py`](tests/test_voice_lint.py) | Unit tests verified automatically on every push via GitHub Actions CI |
+| [`tests/`](tests/) | Unit tests verified automatically on every push via GitHub Actions CI |
 
 ---
 
@@ -76,7 +78,10 @@ python3 scripts/x_hot_radar.py
 python3 scripts/voice_lint.py --text "Spent 2 hours fixing iPad header overflow today. Shipped it, moving on."
 python3 scripts/voice_lint.py --file logs/day-01.md
 
-# 4. Run unit tests
+# 4. Run the closed-loop growth analyzer to see which tactics win or lose
+python3 scripts/analyze_growth.py
+
+# 5. Run unit tests
 python3 -m unittest discover -s tests -v
 ```
 

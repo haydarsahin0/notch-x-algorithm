@@ -1,0 +1,70 @@
+[
+  {
+    "id": "exp-001",
+    "date": "2026-11-29",
+    "channel": "x_dm",
+    "category": "cold_dm_offer",
+    "summary": "Cold DM to a newly following Base account offering a follower giveaway + creator allocation.",
+    "metrics": {
+      "impressions": 1,
+      "replies": 1,
+      "follows": 0,
+      "profile_clicks": 0,
+      "claims": 0
+    },
+    "outcome": "loss",
+    "lesson": "Cold DM token offers immediately trigger spam/scam defense reflexes on X even when the person just followed you.",
+    "rule_change": "Banned cold DM token offers. Keep graceful no-ego exits when someone declines, and earn trust publicly via replies and code first."
+  },
+  {
+    "id": "exp-002",
+    "date": "2026-11-29",
+    "channel": "onchain_github",
+    "category": "direct_builder_gift",
+    "summary": "Sent randomized 150-250 $NTCH gifts to 15 active indie devs with public README Base wallets + plain-text curiosity note (zero links, zero exact amount).",
+    "metrics": {
+      "impressions": 15,
+      "replies": 0,
+      "follows": 0,
+      "profile_clicks": 0,
+      "claims": 15
+    },
+    "outcome": "win",
+    "lesson": "Randomized gift sizes prevent uniform bot-looking holder tables on GeckoTerminal; plain-text zero-link notes avoid spam filters.",
+    "rule_change": "Keep randomized non-uniform amounts for manual gifts and never include raw links or em-dashes in cold developer emails."
+  },
+  {
+    "id": "exp-003",
+    "date": "2026-11-29",
+    "channel": "farcaster",
+    "category": "channel_launch",
+    "summary": "Tested Farcaster onboarding with video upload and /base channel posting on a fresh account.",
+    "metrics": {
+      "impressions": 0,
+      "replies": 0,
+      "follows": 0,
+      "profile_clicks": 0,
+      "claims": 0
+    },
+    "outcome": "mixed",
+    "lesson": "Fresh Farcaster accounts block native video uploads and big curated channels (/base) require member status.",
+    "rule_change": "On Farcaster, attach crisp static architecture diagrams (launch-flowchart.png) on home/open channels and reply to active /base-builds builders first to earn member invites."
+  },
+  {
+    "id": "exp-004",
+    "date": "2026-12-01",
+    "channel": "x_public",
+    "category": "spotlight_under_100",
+    "summary": "Day 1: 3 Quiet Under-100-Star Repos spotlight (@backmeupplz, @fboiero, @0xgoel) + 5 genuine zero-pitch builder replies + EIP-6963 Build-in-Public clip.",
+    "metrics": {
+      "impressions": 0,
+      "replies": 0,
+      "follows": 0,
+      "profile_clicks": 0,
+      "claims": 0
+    },
+    "outcome": "pending",
+    "lesson": "Awaiting Day 1 live metrics to benchmark spotlight vs. build-in-public vs. zero-pitch reply conversion.",
+    "rule_change": "Will calibrate Day 2 tactic mix based on actual Day 1 reply rate and profile clicks."
+  }
+]

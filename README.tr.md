@@ -45,7 +45,10 @@ python3 scripts/x_hot_radar.py
 # 3. Tweet taslaklarını yapay zeka klişesi ve algoritma kurallarına göre denetle
 python3 scripts/voice_lint.py --file logs/day-01.md
 
-# 4. Birim testlerini çalıştır
+# 4. Geçmiş hamleleri analiz et ve hangi taktiği büyütüp hangisini keseceğini gör
+python3 scripts/analyze_growth.py
+
+# 5. Birim testlerini çalıştır
 python3 -m unittest discover -s tests -v
 ```
 
@@ -60,4 +63,6 @@ python3 -m unittest discover -s tests -v
 | [`scripts/scout_x_builders.py`](scripts/scout_x_builders.py) | 0 TL GitHub → X yüksek potansiyelli geliştirici radarı |
 | [`scripts/x_hot_radar.py`](scripts/x_hot_radar.py) | Son 1 saat Base & indie geliştirici sıcak tweet arama motoru |
 | [`scripts/voice_lint.py`](scripts/voice_lint.py) | Tweet & reply insanilik / algoritma denetleyicisi |
+| [`scripts/analyze_growth.py`](scripts/analyze_growth.py) | Kapalı döngü deney analizcisi (kazanan/kaybeden hamlelere göre strateji günceller) |
+| [`memory/`](memory/) | Veriye dayalı hafıza ([`experiments.json`](memory/experiments.json) + [`LEARNINGS.md`](memory/LEARNINGS.md)) |
 | [`logs/day-01.md`](logs/day-01.md) | Gün 1 hazır profil, sabitlenmiş tweet, 3 gizli proje vitrini ve 5 hedef geliştirici listesi |

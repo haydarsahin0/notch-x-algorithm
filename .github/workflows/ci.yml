@@ -29,3 +29,6 @@ jobs:
 
       - name: Lint Day 1 drafts for zero AI slop
         run: python3 scripts/voice_lint.py --file logs/day-01.md
+
+      - name: Run closed-loop experiment analyzer
+        run: python3 scripts/analyze_growth.py
