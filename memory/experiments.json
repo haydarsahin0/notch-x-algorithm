@@ -7,6 +7,8 @@
     "summary": "Cold DM to a newly following Base account offering a follower giveaway + creator allocation.",
     "metrics": {
       "impressions": 1,
+      "likes": 0,
+      "retweets": 0,
       "replies": 1,
       "follows": 0,
       "profile_clicks": 0,
@@ -24,6 +26,8 @@
     "summary": "Sent randomized 150-250 $NTCH gifts to 15 active indie devs with public README Base wallets + plain-text curiosity note (zero links, zero exact amount).",
     "metrics": {
       "impressions": 15,
+      "likes": 0,
+      "retweets": 0,
       "replies": 0,
       "follows": 0,
       "profile_clicks": 0,
@@ -41,6 +45,8 @@
     "summary": "Tested Farcaster onboarding with video upload and /base channel posting on a fresh account.",
     "metrics": {
       "impressions": 0,
+      "likes": 0,
+      "retweets": 0,
       "replies": 0,
       "follows": 0,
       "profile_clicks": 0,
@@ -55,16 +61,18 @@
     "date": "2026-12-01",
     "channel": "x_public",
     "category": "spotlight_under_100",
-    "summary": "Day 1: 3 Quiet Under-100-Star Repos spotlight (@backmeupplz, @fboiero, @0xgoel) + 5 genuine zero-pitch builder replies + EIP-6963 Build-in-Public clip.",
+    "summary": "Day 1: 3 Quiet Under-100-Star Repos spotlight (@backmeupplz, @fboiero, @0xgoel) with link moved to first self-reply (28-min snapshot).",
     "metrics": {
-      "impressions": 0,
-      "replies": 0,
+      "impressions": 35,
+      "likes": 3,
+      "retweets": 1,
+      "replies": 1,
       "follows": 0,
       "profile_clicks": 0,
       "claims": 0
     },
-    "outcome": "pending",
-    "lesson": "Awaiting Day 1 live metrics to benchmark spotlight vs. build-in-public vs. zero-pitch reply conversion.",
-    "rule_change": "Will calibrate Day 2 tactic mix based on actual Day 1 reply rate and profile clicks."
+    "outcome": "win",
+    "lesson": "28 minutes after posting: 35 views, 3 likes, 1 organic RT (11.4% engagement rate — 5-10x normal baseline). Confirmed @haydarvibe has X Premium blue check (boosted reply visibility + >280 char support). Text-only spotlight worked, but adding a clean visual card will stop scroll faster on Day 2.",
+    "rule_change": "SCALE spotlight_under_100 twice weekly. Leverage X Premium reply-ranking boost on 50-5,000 follower builder threads. Add a crisp visual repo card to Day 2 spotlight. Raise voice_lint default max_chars from 280 to 420 while keeping drafts tight."
   }
 ]

@@ -49,6 +49,8 @@ def summarize_by_category(items: list[dict[str, Any]]) -> dict[str, dict[str, An
                 "mixed": 0,
                 "pending": 0,
                 "impressions": 0,
+                "likes": 0,
+                "retweets": 0,
                 "replies": 0,
                 "follows": 0,
                 "profile_clicks": 0,
@@ -67,7 +69,7 @@ def summarize_by_category(items: list[dict[str, Any]]) -> dict[str, dict[str, An
             s["pending"] += 1
 
         m = item.get("metrics") or {}
-        for k in ("impressions", "replies", "follows", "profile_clicks", "claims"):
+        for k in ("impressions", "likes", "retweets", "replies", "follows", "profile_clicks", "claims"):
             s[k] += int(m.get(k, 0) or 0)
     return stats
 
@@ -80,11 +82,12 @@ def recommend_adjustments(stats: dict[str, dict[str, Any]]) -> list[str]:
             recs.append(f"[WAIT] '{cat}': {s['pending']} pending experiment(s) — record metrics before scaling.")
             continue
         win_rate = s["wins"] / decided
+        er = ((s["likes"] + s["retweets"] + s["replies"]) / s["impressions"] * 100) if s["impressions"] > 0 else 0.0
         if s["losses"] > 0 and s["wins"] == 0:
             recs.append(f"[KILL] '{cat}': 0/{decided} wins — stop spending time here unless redesigned.")
         elif win_rate >= 0.6:
             recs.append(
-                f"[SCALE] '{cat}': {s['wins']}/{decided} wins (replies={s['replies']}, follows={s['follows']}, claims={s['claims']}) — double down."
+                f"[SCALE] '{cat}': {s['wins']}/{decided} wins (ER={er:.1f}%, likes={s['likes']}, rt={s['retweets']}, claims={s['claims']}) — double down."
             )
         else:
             recs.append(
@@ -105,9 +108,10 @@ def render_report(items: list[dict[str, Any]]) -> str:
         "By Tactic Category:",
     ]
     for cat, s in sorted(stats.items()):
+        er = ((s["likes"] + s["retweets"] + s["replies"]) / s["impressions"] * 100) if s["impressions"] > 0 else 0.0
         lines.append(
             f"  - {cat:22s} | runs={s['total']} (W:{s['wins']} M:{s['mixed']} L:{s['losses']} P:{s['pending']})"
-            f" | imp={s['impressions']} rep={s['replies']} fol={s['follows']} clk={s['profile_clicks']} clm={s['claims']}"
+            f" | imp={s['impressions']} like={s['likes']} rt={s['retweets']} rep={s['replies']} clm={s['claims']} | ER={er:.1f}%"
         )
     lines.append("")
     lines.append("Data-Driven Strategy Adjustments:")

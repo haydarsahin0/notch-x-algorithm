@@ -36,9 +36,11 @@ class TestVoiceLint(unittest.TestCase):
         self.assertTrue(any("Em-dash" in e for e in res.errors))
         self.assertTrue(any("emojis" in e for e in res.errors))
 
-    def test_flags_over_280_chars(self) -> None:
-        res = voice_lint.lint_draft("a" * 281, kind="main")
-        self.assertTrue(any("Too long" in e for e in res.errors))
+    def test_flags_over_char_limits(self) -> None:
+        res_280 = voice_lint.lint_draft("a" * 281, kind="main", max_chars=280)
+        self.assertTrue(any("Too long" in e for e in res_280.errors))
+        res_default = voice_lint.lint_draft("a" * 421, kind="main")
+        self.assertTrue(any("Too long" in e for e in res_default.errors))
 
     def test_x_hot_radar_urls(self) -> None:
         url = x_hot_radar.build_url('"on base" within_time:1h', live=True)

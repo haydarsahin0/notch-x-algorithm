@@ -61,7 +61,7 @@ class LintResult:
     errors: list[str]
 
 
-def lint_draft(text: str, kind: str = "main", max_chars: int = 280) -> LintResult:
+def lint_draft(text: str, kind: str = "main", max_chars: int = 420) -> LintResult:
     clean = text.strip()
     lower = clean.lower()
     errors: list[str] = []
@@ -90,7 +90,7 @@ def lint_draft(text: str, kind: str = "main", max_chars: int = 280) -> LintResul
     return LintResult(kind=kind, text=clean, errors=errors)
 
 
-def lint_markdown_file(path: str, max_chars: int = 280) -> list[LintResult]:
+def lint_markdown_file(path: str, max_chars: int = 420) -> list[LintResult]:
     with open(path, "r", encoding="utf-8") as f:
         content = f.read()
     results: list[LintResult] = []
@@ -107,7 +107,7 @@ def main() -> int:
     group.add_argument("--text", help="Single tweet or reply string to lint")
     group.add_argument("--file", help="Markdown log file containing ```tweet:main / ```tweet:reply blocks")
     parser.add_argument("--kind", choices=["main", "reply"], default="main", help="Draft type for --text")
-    parser.add_argument("--max-chars", type=int, default=280, help="Max character length (default: 280)")
+    parser.add_argument("--max-chars", type=int, default=420, help="Max character length (default: 420 for X Premium)")
     args = parser.parse_args()
 
     results = (
